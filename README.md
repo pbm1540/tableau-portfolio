@@ -1,7 +1,7 @@
 # tableau-portfolio
 Tableau Portfolio on Tableau Public
 
-Below is are link to the visualizations I have developed so far on Tableau Public:
+Below are links to the visualizations I have developed so far on Tableau Public:
 
 Makeover Monday Visualizations:
 
